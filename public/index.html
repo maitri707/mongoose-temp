@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mongoose</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>BDA 1</h1>
+    <p>This is a simple static page served by Express. Use the API endpoints to interact with MongoDB.</p>
+
+    <section id="create">
+      <h2>Create an item</h2>
+      <input id="itemName" placeholder="Item name" />
+      <button id="createBtn">Create</button>
+      <div id="createResult"></div>
+    </section>
+
+    <section id="list">
+      <h2>Items</h2>
+      <button id="refreshBtn">Refresh</button>
+      <ul id="itemsList"></ul>
+    </section>
+  </main>
+  <script src="/script.js"></script>
+</body>
+</html>
